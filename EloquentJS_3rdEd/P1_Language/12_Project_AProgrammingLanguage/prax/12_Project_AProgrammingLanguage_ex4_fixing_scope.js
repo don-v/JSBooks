@@ -239,5 +239,5 @@ do(define(x, 4),
    print(x))
 `);
 // → 50
-run(`set(quux, true)`);
+// run(`set(quux, true)`);
 // → Some kind of ReferenceError
