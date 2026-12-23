@@ -27,7 +27,9 @@ function parseExpression(program) {
 
 function skipSpace(string) {
   let skippable = string.match(/^(\s|#.*)*/);
-  return string.slice(skippable[0].length);
+  first_element_of_skippable = skippable[0];
+  slice_length = skippable[0].length;
+  return string.slice(slice_length);
 }
 
 function parseApply(expr, program) {
